@@ -3,6 +3,14 @@
 Part-level physical inference, task-aware mesh simplification and editing with
 multi-view VLM evidence and geometric constraints.
 
+## PartPhy3D Studio
+
+[**Launch the interactive demo**](https://fanyizhi.github.io/PartPhy3D/#en) · [中文体验](https://fanyizhi.github.io/PartPhy3D/#zh) · [Offline version](demo/)
+
+Take apart a lamp, radio, stool or hammer in 3D. Pick a part, change its mass or color, and compare the original with your edit. The four models are procedural examples with hand-set masses. The demo runs entirely in your browser.
+
+[![A portable radio with selectable parts and a mass editor in PartPhy3D Studio](demo/preview.png)](https://fanyizhi.github.io/PartPhy3D/#en)
+
 [Latest figures](paper_assets/chaise_reference_20261111_final/README.md) ·
 [Results](docs/results/chaise_reference_20261111_zh.md) ·
 [Reproduction](docs/REFERENCE_MESH_STUDY_zh.md) ·

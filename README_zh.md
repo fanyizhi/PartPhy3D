@@ -2,6 +2,14 @@
 
 多视角 VLM 与 Mesh 几何约束结合的部件物理推断、减面与编辑研究。
 
+## PartPhy3D Studio 三维工作台
+
+[**在线体验**](https://fanyizhi.github.io/PartPhy3D/#zh) · [English](https://fanyizhi.github.io/PartPhy3D/#en) · [离线版本](demo/)
+
+试着拆下锤头、调整锤柄质量，再对比编辑前后的变化。台灯、收音机、圆凳和木柄锤均为程序生成的示例，质量由人工设定。所有操作在浏览器内完成。
+
+[![工作台中的收音机、部件选择和质量编辑面板](demo/preview.png)](https://fanyizhi.github.io/PartPhy3D/#zh)
+
 [最新图件](paper_assets/chaise_reference_20261111_final/README.md) ·
 [实验结果](docs/results/chaise_reference_20261111_zh.md) ·
 [方法与复现](docs/REFERENCE_MESH_STUDY_zh.md) ·
