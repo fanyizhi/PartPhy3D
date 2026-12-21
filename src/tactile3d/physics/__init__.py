@@ -1,1 +1,0 @@
-"""Tactile property estimation."""
